@@ -46,6 +46,7 @@ Step-by-step instructions, rules, and output format.
 ## Collections
 
 - [milad-ahmd/agent-skills](https://github.com/milad-ahmd/agent-skills) - 51 practical skills for developers and marketers with a one-line installer.
+- [100x Engineer Skill](https://github.com/DeadInternetStudios/100x-engineer-skill) - 13 skills that plan agent work first and verify it with tests and formal checks.
 
 ## Git & workflow
 
