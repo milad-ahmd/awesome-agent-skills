@@ -124,6 +124,7 @@ Step-by-step instructions, rules, and output format.
 - [competitor-spy](https://github.com/milad-ahmd/competitor-spy) - Competitor analysis of pricing, messaging, socials, ads and reviews, with a SWOT and opportunities.
 - [influencer-outreach](https://github.com/milad-ahmd/influencer-outreach) - Influencer and UGC campaigns: vetting, outreach DMs, briefs and tracking.
 - [social-analytics-reporter](https://github.com/milad-ahmd/social-analytics-reporter) - Social media analytics exports into a clear report with KPIs, reasons and next actions.
+- [social-media-comment-research](https://github.com/aistudio12/socialmediascraper-skills/blob/e42723077247538117c5dd5c92c65c65d85ba50a/skills/social-media-comment-research/SKILL.md) - Analyze bounded public-comment samples into source-backed feedback briefs with [SocialMediaScraper](https://socialmediascraper.org/), using customer authentication and prepaid API usage.
 
 ## Ideas wanted
 
