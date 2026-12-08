@@ -60,6 +60,7 @@ Step-by-step instructions, rules, and output format.
 - [test-gap-hunter](https://github.com/milad-ahmd/test-gap-hunter) - Find the riskiest untested code and write tests in the project's framework.
 - [screenshot-to-component](https://github.com/milad-ahmd/screenshot-to-component) - Screenshot to a component built with the project design system.
 - [a11y-fixer](https://github.com/milad-ahmd/a11y-fixer) - WCAG 2.2 AA audit that fixes issues in code.
+- [heizi-shuohua](https://github.com/buttercannfly/heizi-shuohua/tree/main/skills/heizi-shuohua) - Anti-sycophancy skill with zero-dependency web, repo, code, and idea probes that backs every critique with verified proof.
 
 ## Security & maintenance
 
