@@ -81,6 +81,7 @@ Step-by-step instructions, rules, and output format.
 
 - [launch-post-writer](https://github.com/milad-ahmd/launch-post-writer) - X thread, Show HN, LinkedIn and Reddit launch posts from a repo.
 - [landing-page-roaster](https://github.com/milad-ahmd/landing-page-roaster) - Scored, honest roast of a landing page plus copy rewrites.
+- [leadsets-skills](https://github.com/leadsets/leadsets-skills) - Open-source B2B go-to-market skills for finding prospects, enriching contacts and companies, verifying work emails, and tracking hiring signals via Leadsets MCP.
 
 ## Fun, agent superpowers & ops
 
