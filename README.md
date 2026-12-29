@@ -79,6 +79,7 @@ Step-by-step instructions, rules, and output format.
 
 ## Growth
 
+- [agent-a](https://github.com/vishal-growth-marketing/Agent-A) - 13 B2B marketing skills with review roles that log caught mistakes and list what to verify.
 - [launch-post-writer](https://github.com/milad-ahmd/launch-post-writer) - X thread, Show HN, LinkedIn and Reddit launch posts from a repo.
 - [landing-page-roaster](https://github.com/milad-ahmd/landing-page-roaster) - Scored, honest roast of a landing page plus copy rewrites.
 
